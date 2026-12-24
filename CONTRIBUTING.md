@@ -34,6 +34,8 @@ Build:
 ./gradlew assembleDevDebug
 ```
 
+To build an installable Dev Debug APK in GitHub Actions without production signing secrets, run the **Android Dev Debug APK** workflow from the Actions tab and download the `starmusic-dev-debug` artifact. This uses the debug signing key and the separate `com.dev.starmusic` package; it does not update the production app.
+
 Windows:
 ```powershell
 .\gradlew.bat assembleDevDebug
